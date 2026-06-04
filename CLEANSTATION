@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ba7bou7 Premium Detailing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Ba7bou7 Premium Detailing</h1>
+        <p>Experience top-tier care for your vehicle and home.</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </header>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service">
+            <h3>Oil Changing</h3>
+            <p>Fast, efficient oil changes to keep your engine running smoothly.</p>
+        </div>
+        <div class="service">
+            <h3>Full Cleaning (Inside & Outside)</h3>
+            <p>We thoroughly clean your car inside and out for that fresh feel.</p>
+        </div>
+        <div class="service">
+            <h3>House Cleaning</h3>
+            <p>Professional home cleaning services tailored to your needs.</p>
+        </div>
+        <div class="service">
+            <h3>Ceramic Protection</h3>
+            <p>Advanced ceramic coating to protect your car’s exterior for the long
